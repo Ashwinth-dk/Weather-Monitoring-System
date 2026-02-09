@@ -1,0 +1,212 @@
+/* Global Settings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.homeContainer {
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9; /* Light background color */
+  color: #333; /* Dark text color for readability */
+}
+
+/* Home Container */
+.homeContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 100vh;
+  text-align: center;
+  animation: fadeIn 1.5s ease-out forwards;
+  padding: 20px;
+  overflow: hidden;
+}
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: white; /* White background for navbar */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #FF66B2; /* Keep your existing color for logo */
+}
+
+.navLinks {
+  list-style-type: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navLinks a {
+  text-decoration: none;
+  color: #333; /* Dark color for links */
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.navLinks a:hover {
+  color: #FF66B2; /* Keep hover color */
+}
+
+/* Main Content Section */
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 100px;
+  text-align: center;
+}
+
+.introduction {
+  margin-bottom: 20px;
+  animation: fadeUp 1.2s ease-out forwards;
+}
+
+.introduction h2 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #333; /* Dark color for headings */
+}
+
+.introduction p {
+  font-size: 18px;
+  margin: 20px 0;
+  line-height: 1.6;
+  color: #555; /* Medium gray for paragraph text */
+}
+
+/* Button Container */
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.styledButton {
+  padding: 14px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(90deg, #ff66b2, #d847ff);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.styledButton:hover {
+  background: linear-gradient(90deg, #ff4da6, #c339ff);
+  transform: translateY(-3px);
+}
+
+/* Slider styles */
+.slider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  position: relative;
+  width: 80%;
+  height: 200px;
+  overflow: hidden;
+  background: #fff; /* White background for slider */
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Shadow for depth */
+}
+
+.sliderImage {
+  width: 22%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  margin: 0 1%;
+  animation: fadeIn 1.2s ease-out;
+  transition: transform 0.5s ease;
+}
+
+.sliderButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.8); /* Slightly transparent white for buttons */
+  color: black; /* Dark text color */
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 24px;
+  z-index: 1;
+  border-radius: 50%; /* Rounded buttons */
+}
+
+.sliderButton:hover {
+  background: rgba(255, 255, 255, 1); /* Fully opaque on hover */
+}
+
+.sliderButton:nth-of-type(1) {
+  left: 10px;
+}
+
+.sliderButton:nth-of-type(2) {
+  right: 10px;
+}
+
+/* User Profile */
+.userProfile {
+  display: flex;
+  align-items: center;
+}
+
+.profileImage {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .content {
+    padding: 20px;
+  }
+
+  .introduction h2 {
+    font-size: 36px;
+  }
+
+  .styledButton {
+    width: 100%;
+    margin: 10px 0;
+  }
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Fade Up Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
